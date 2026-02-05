@@ -1,0 +1,28 @@
+{% load static %}
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>CRUD-PROJECT</title>
+    <!-- Bootstrap css -->
+    <link
+      rel="stylesheet"
+      href="{% static 'myapp/bootstrap/bootstrap.min.css' %}"
+    />
+  </head>
+  <body>
+    <div class="container">
+      <h2 class="text-center alert alert-danger">
+        Function Based View ModelForm
+      </h2>
+
+      {% block content %} {% endblock content %}
+    </div>
+
+    <link
+      rel="stylesheet"
+      href="{% static 'myapp/bootstrap/bootstrap.bundle.js' %}"
+    />
+  </body>
+</html>

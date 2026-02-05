@@ -1,0 +1,31 @@
+body {
+  background-color:#ffc3c3;
+}
+p,h1 {
+  background-color: rgb(168, 98, 13);
+  color: rgb(252, 227, 3);
+}
+img {
+  
+  width:250px;
+  height: 200px;
+  border-radius: 50%;
+  
+}
+li {
+  color:rgba(130, 55, 2, 0.874);
+  font-size: 30px;
+ 
+}
+button{
+  width: 130px;
+  height: 40px;
+  color: white;
+  font-size: 20px;
+  position: relative;
+  left: 270px;
+  bottom: 140px;
+  background-color: rgb(15, 155, 38);
+  border-radius: 50px;
+
+}

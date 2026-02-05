@@ -1,0 +1,28 @@
+{% load static %}
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>base-page</title>
+    {% block corecss %}
+    <link rel="stylesheet" href="{% static 'core/css/style.css' %}" />
+    {% endblock corecss %}
+  </head>
+  <body>
+    <ol>
+      <li>Akash kumar</li>
+      <li>bikash kumar</li>
+      <li>prajapati G</li>
+      <li>pandit G</li>
+    </ol>
+
+    {% block akash %}
+    <image src="{% static 'core/image/pic.jpeg' %}" >
+    {% endblock %} 
+    
+    {% block mytext %}
+    <h1>this is parent page</h1>
+    {% endblock %}
+  </body>
+</html>
